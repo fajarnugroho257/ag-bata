@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+    .h-bg {
+        height: calc(100vh - 76px);
+    }
+}
+
+@layer components {
+    .active-header {
+        @apply border-b-2 font-semibold;
+    }
+}
